@@ -1,0 +1,34 @@
+@charset "UTF-8";
+
+body{
+    background-color: rgb(85, 160, 142);
+}
+h1 {
+    text-align: center;
+    text-shadow: 2px 2px 5px black;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 40px;
+    font: bold;
+}
+p {
+    
+}
+label{
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+form{
+    height: 300px;
+    border-radius: 10px;
+    background-color: rgb(1, 130, 93);
+}
+select{
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    height: 30px;
+    background-color: rgb(74, 106, 96);
+}
+#n1{
+    color: blue;
+}
